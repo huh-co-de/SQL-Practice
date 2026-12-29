@@ -40,11 +40,14 @@ SQL-Practice/
 ├── SQL-Notes/
 │   └── SQL_Notes.md
 │
-└── SQL-Exercises/
-    ├── Level 2 — WHERE and filtering.sql
-    ├── Level 3 — Aggregates and GROUP BY.sql
-    ├── Level 4 — ORDER BY, LIMIT, aliases.sql
-    └── Level 5 — JOINs.sql
+├── SQL-Exercises/
+│   ├── Level 2 — WHERE and filtering.sql
+│   ├── Level 3 — Aggregates and GROUP BY.sql
+│   ├── Level 4 — ORDER BY, LIMIT, aliases.sql
+│   └── Level 5 — JOINs.sql
+│
+└── Database/
+    └── Parks_and_Recreation_Setup.sql
 ```
 
 ## Learning Goals
