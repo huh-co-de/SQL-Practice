@@ -41,10 +41,10 @@ SQL-Practice/
 │   └── SQL_Notes.md
 │
 └── SQL-Exercises/
-    ├── f699f6ca-e2f1-4973-9a73-3a705135c5a1-Level 2 — WHERE and filtering.sql
-    ├── 6c69344b-93bb-4264-835b-6ec0a9640b74-Level 3 — Aggregates and GROUP BY.sql
-    ├── 4e2e8fdc-5566-4d7f-8cc2-c99870e8d4ad-Level 4 — ORDER BY, LIMIT, aliases.sql
-    └── 5ac5bacc-1270-4077-83f8-6e6a5380d91e-Level 5 — JOINs.sql
+    ├── Level 2 — WHERE and filtering.sql
+    ├── Level 3 — Aggregates and GROUP BY.sql
+    ├── Level 4 — ORDER BY, LIMIT, aliases.sql
+    └── Level 5 — JOINs.sql
 ```
 
 ## Learning Goals
